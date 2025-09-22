@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Form Pembelian</title>
+    <link rel="stylesheet" href="css/tawakkal.css">
+</head>
+<body>
+    <form action="#">
+        <h1>Form Pembelian</h1>
+         <div class="name-row">
+        <div class="name-first">
+            <label for="nama_depan">Nama Depan:</label>
+            <input type="text" id="nama_depan" name="nama_depan" placeholder="Masukkan nama depan">
+        </div>
+        <div class="name-second">
+            <label for="nama_belakang">Nama Belakang:</label>
+            <input type="text" id="nama_belakang" name="nama_belakang" placeholder="Masukkan nama belakang">
+        </div>
+    </div>
+    
+        <div>
+            <label for="email">Email:</label>
+            <input type="email" id="email" name="email" placeholder="Masukkan email kamu">
+        </div>
+        <div class="tel-row">
+    <label for="telepon">Nomor Telepon:</label>
+    <div class="tel-input">
+        <input type="text" id="telepon" name="telepon" placeholder="Masukkan nomor telepon">
+        <button type="button">Verifikasi</button>
+    </div>
+        </div>
+
+        <div>
+            <label for="jenis_pembelian">Jenis Pembelian:</label>
+            <select id="jenis_pembelian" name="jenis_pembelian">
+                <option value="Elektronik">Elektronik</option>
+                <option value="Pakaian">Pakaian</option>
+                <option value="Makanan">Makanan</option>
+                <option value="Minuman">Minuman</option>
+            </select>
+        </div>
+        <div>
+            <label for="tanggal_pembelian">Tanggal Pembelian:</label>
+            <input type="date" id="tanggal_pembelian" name="tanggal_pembelian">
+        </div>
+        <div>
+            <label for="harga">Harga:</label>
+            <input type="text" id="harga" name="harga" placeholder="Masukkan harga barang">
+        </div>
+        <button type="submit">Submit</button>
+    </form>
+</body>
+</html>
